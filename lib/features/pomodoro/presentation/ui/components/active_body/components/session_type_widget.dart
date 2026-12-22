@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '/core/resources/assets_manager.dart';
 import '/core/widgets/default_svg_icon.dart';
 import '/core/widgets/spacing.dart';

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '/core/constants/app_constants.dart';
 import '/core/helpers/extensions/context_extensions.dart';
 import '/core/widgets/svg_icon_button.dart';
@@ -28,7 +28,7 @@ class DeletableTaskCard extends StatelessWidget {
       borderRadius: BorderRadiusGeometry.circular(10),
       child: SizeTransition(
         sizeFactor: animation,
-        axisAlignment: 0.0,
+        alignment: Alignment.center,
         child: Stack(
           children: [
             LayoutBuilder(

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' show ThemeMode;
+import 'package:material_ui/material_ui.dart' show ThemeMode;
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../domain/repo/base_theme_repo.dart';
 import '/core/constants/app_constants.dart';
